@@ -50,7 +50,7 @@ No RS dVPN Core account or custodial wallet is required.
 - Tor-aware speed testing.
 
 **Platform-specific networking:**
-- **Windows:** Tor runs through a local proxy at `127.0.0.1:2080`, configured as the current user's system proxy.
+- **Windows:** Tor runs through a local proxy, configured as the current user's system proxy.
 - **macOS:** Tor uses a SOCKS5 proxy configured on the active network service.
 - **Linux:** Tor connectivity uses a TUN interface.
 
