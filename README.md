@@ -70,7 +70,7 @@ See individual release notes for installation instructions and platform-specific
 
 ### Windows
 - Administrator privileges are required.
-- Tor/Snowflake operates through the Windows system proxy (`127.0.0.1:2080`).
+- Tor/Snowflake operates through the Windows system proxy.
 - Applications that ignore system proxy settings are not routed through Tor.
 
 ### macOS
